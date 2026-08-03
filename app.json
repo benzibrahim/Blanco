@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "BLANC",
+    "name": "BLANC Living",
     "slug": "blanc-living-mobile",
+    "description": "Luxury garment care, collection booking and studio services in a refined mobile experience.",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

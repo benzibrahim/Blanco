@@ -1,6 +1,7 @@
 {
-  "name": "react-native-demo",
+  "name": "blanc-living-mobile",
   "version": "1.0.0",
+  "description": "A refined React Native and Expo mobile experience for BLANC Living's luxury garment care services.",
   "main": "index.ts",
   "dependencies": {
     "@expo-google-fonts/dm-sans": "^0.4.2",
@@ -21,7 +22,14 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && expo install --check"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benzibrahim/blanc-living-mobile.git"
+  },
+  "license": "MIT",
   "private": true
 }
